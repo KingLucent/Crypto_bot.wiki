@@ -3,11 +3,11 @@ Welcome to the Crypto_bot wiki!
 
 `import telebot`
 
-`t= open("token.txt","r")`
+t= open("token.txt","r")
 
 `if t.mode == 'r':`
 
-    `contents = t.read()`
+    contents = t.read()
 
 `TOKEN=contents`
 
@@ -64,18 +64,6 @@ https://telegra.ph/Korotkij-ekskurs-po-botu-11-04' )`
     `elif message.text.lower() == 'practise':`
 
         `bot.send_message(message.chat.id, '/p1 - Ceasar \n /p2 \n /p3  \n /p4 \n /p5')`
-
-    `elif message.text.lower() == 'я тебя не люблю':`
-
-        `bot.send_sticker(message.chat.id, 'CAADAgADZgkAAnlc4gmfCor5YbYYRAI')`
-
-    `print(message.chat.id)`
-
-`@bot.message_handler(content_types=['sticker'])`
-
-`def sticker_id(message):`
-
-    `print(message)`
 
 `print ('Listening ...')`
 
